@@ -17,8 +17,8 @@ A real-time e-commerce data streaming pipeline built with Docker, Kafka, Python,
 ## Project Structure
 
 ## Roadmap
--[x] Learn Linux Basics 
--[x] Learn Docker Basics 
--[x] Create Github Repository
--[x] Set up project structure
+- [x] Learn Linux Basics 
+- [x] Learn Docker Basics 
+- [x] Create Github Repository
+- [x] Set up project structure
 
