@@ -4,3 +4,18 @@ services:
     container_name: kafka
     ports:
       - "9092:9092"
+
+  postgres:
+    image: postgres:16
+    container_name: postgres
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_USER: nehir
+      POSTGRES_PASSWORD: nehir123
+      POSTGRES_DB: ecommerce
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
