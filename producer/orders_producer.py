@@ -18,7 +18,7 @@ def delivery_report(error,message):
                 f"offset={message.offset()}"
                 )
 
-csv_path = "../data/northwind_orders.csv"
+csv_path = "./data/northwind_orders.csv"
 
 
 with open(csv_path, mode="r", encoding="utf-8") as file:
