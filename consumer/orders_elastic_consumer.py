@@ -33,7 +33,9 @@ try:
             continue
 
         order = json.loads(message.value().decode("utf-8"))
-
+        if order.get("shipped_date") == "":
+            order["shipped_date"] = None
+        
         response = es.index(
             index="orders",
             id=order["order_id"],
